@@ -1,0 +1,69 @@
+/* Tổng thể */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto; /* Căn giữa toàn bộ nội dung web */
+}
+
+/* Tiêu đề và hình ảnh nằm cùng hàng */
+.header-flex {
+    display: flex;
+    justify-content: space-between; /* Đẩy chữ sang trái, ảnh sang phải */
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.horse-img {
+    width: 120px; /* Thu phóng hình ảnh */
+    height: auto;
+}
+
+/* ĐỒNG HỒ NẰM NGANG */
+#countdown {
+    display: flex; /* Kích hoạt chế độ hàng ngang */
+    justify-content: center; /* Căn giữa các hộp thời gian */
+    gap: 15px; /* Khoảng cách giữa các hộp */
+    background: #eee;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.time-box {
+    background: #ffcc00; /* Màu vàng giống ảnh bạn gửi */
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 100px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* CHIA CỘT NỘI DUNG */
+.grid-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Chia làm 3 cột bằng nhau */
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%; /* Hình ảnh tự co giãn theo hộp */
+    border-radius: 5px;
+}
